@@ -1,0 +1,127 @@
+@import "../../../scss/main.scss";
+
+.hire-section {
+    background-color: var(--theme-hire-background-color);
+    padding: 100px 0;
+
+    @media(max-width:576px) {
+        padding: 50px 0;
+    }
+
+    .hire-heading {
+        padding: 0 0 60px;
+
+        @media(max-width:576px) {
+            padding-bottom: 40px;
+        }
+
+        h2 {
+            @include font48-bold;
+            text-align: center;
+            color: var(--theme-black-text-color);
+
+            @media(max-width:576px) {
+                @include font30-bold;
+            }
+        }
+    }
+
+    .hire-grid {
+        @include grid;
+        grid-template-columns: repeat(4, 1fr);
+
+        @media(max-width:768px) {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+        }
+
+        @media(max-width:576px) {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+
+        .hire-item {
+
+            .hire-line {
+                img {
+                    position: absolute;
+                    margin-left: 240px;
+                    margin-top: 35px;
+
+                    @media(max-width:768px) {
+                        display: none;
+                    }
+
+                    @media(max-width:1180px) {
+                        display: none;
+                    }
+
+                    @media(max-width:576px) {
+                        display: none;
+                    }
+
+                }
+            }
+
+            .hire-line-tablet {
+                img {
+                    position: absolute;
+                    margin-left: 240px;
+                    margin-top: 35px;
+
+                    @media(max-width:768px) {
+                        display: none;
+                    }
+
+                    @media(max-width:1180px) {
+                        display: none;
+                    }
+
+                    @media(max-width:576px) {
+                        display: none;
+                    }
+                }
+            }
+
+            .hire-image {
+                @include flex;
+                justify-content: center;
+                padding-bottom: 10px;
+
+                img {
+                    @media(max-width:576px) {
+                        height: 60px;
+                        object-fit: cover;
+                    }
+                }
+            }
+
+            .hire-text {
+                text-align: center;
+
+                h3 {
+                    @include font22;
+                    text-align: center;
+                    color: var(--theme-black-text-color);
+                    margin-bottom: 22px;
+
+                    @media(max-width:576px) {
+                        @include font18-bold;
+                    }
+                }
+
+                p {
+                    @include font14;
+                    margin: 0 auto;
+                    max-width: 231px;
+                    color: var(--theme-hire-text-color);
+
+                    @media(max-width:576px) {
+                        @include font12;
+                    }
+                }
+            }
+        }
+    }
+}

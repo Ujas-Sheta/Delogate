@@ -1,0 +1,169 @@
+@import "../../../scss/main.scss";
+
+.process-section {
+    background-color: var(--theme-process-background-color);
+    padding: 100px 0;
+
+    @media(max-width:576px) {
+        padding: 50px 0;
+     }
+
+    .process-heading {
+        padding-bottom: 60px;
+
+        @media(max-width:576px) {
+            padding-bottom: 30px;
+         }
+
+        h2 {
+            color: var(--theme-process-text-color);
+            @include font48-medium;
+            text-align: center;
+
+            @media(max-width:576px) {
+                @include font28-medium;
+             }
+        }
+    }
+
+    .process-center {
+        margin: 0 auto;
+        max-width: 1084px;
+
+        .process-main-grid {
+            @include grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 90px;
+
+            @media(max-width:576px) {
+                gap: 20px;
+             }
+
+            @media(max-width:768px) {
+                display: none;
+             }
+
+            .process-main-item {
+                padding-bottom: 30px;
+
+
+                span {
+                    color: var(--theme-black-text-color);
+                    display: block; 
+                    @include font18-bolder;
+                    text-align: center;
+                }
+            }
+        }
+
+        .process-line {
+            background-color: var(--theme-black-text-color);
+            height: 1px;
+            margin: 0 auto;
+            max-width: 947px;
+            position: relative;
+
+            @media(max-width:768px) {
+                display: none;
+             }
+
+            @media(max-width:576px) {
+                margin-bottom: 50px;
+             }
+
+
+            .dot-one {
+                background-color: #362466;
+                border-radius: 18px;
+                height: 18px;
+                width: 18px;
+                left: 8%;
+                position: absolute;
+                top: 0;
+                margin-top: -8px;
+
+                // @media(max-width:576px) {
+                //     left: 12%;
+                //  }
+    
+            }
+
+            .dot-two {
+                background-color: #362466;
+                border-radius: 18px;
+                height: 18px;
+                width: 18px;
+                left: 49%;
+                position: absolute;
+                top: 0;
+                margin-top: -8px;
+            }
+
+            .dot-three {
+                background-color: #362466;
+                border-radius: 18px;
+                height: 18px;
+                width: 18px;
+                position: absolute;
+                right: 7%;
+                top: 0;
+                margin-top: -8px;
+
+                // @media(max-width:576px) {
+                //     right: 10%;
+                //  }
+            }
+        }
+
+        .process-grid {
+            @include grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 90px;
+
+            @media(max-width:576px) {
+                grid-template-columns: 1fr;
+                gap: 20px;
+             }
+
+             @media(max-width:1100px) {
+                gap: 20px;
+             }
+
+            .process-item {
+                padding-top: 14px;
+
+                h3 {
+                    color: var(--theme-language-background-color);
+                    opacity: .1;
+                    @include font66-bolder;
+                    text-align: center;
+
+                    @media(max-width:576px) {
+                        @include font48-bolder;
+                     }
+                }
+
+                h4 {
+                    color: var(--theme-language-background-color);
+                    @include font23-bold;
+                    margin: 0 0 8px;
+                    text-align: center;
+
+                    @media(max-width:576px) {
+                        @include font18-bold;
+                     }
+                }
+
+                p {
+                    color: var(--theme-process-text-color-2);
+                    @include font16;
+                    text-align: center;
+
+                    @media(max-width:576px) {
+                        @include font12;
+                     }
+                }
+            }
+        }
+    }
+}

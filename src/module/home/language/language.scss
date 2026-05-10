@@ -1,0 +1,122 @@
+@import "../../../scss/main.scss";
+
+.language-section {
+    background-color: var(--theme-language-background-color);
+    padding: 120px 0;
+
+    @media(max-width:576px) {
+        padding: 50px 0;
+    }
+
+    .language-flex {
+        @include flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 100px;
+
+        @media(max-width:576px) {
+            display: block;
+            padding-bottom: 50px;
+        }
+
+
+        .language-item {
+            @media(max-width:576px) {
+                padding-bottom: 20px;
+            }
+
+            h2 {
+                color: var(--theme-white-text-color);
+                @include font48-medium;
+                max-width: 487px;
+
+                @media(max-width:576px) {
+                    @include font30-medium;
+                }
+            }
+
+            p {
+                color: var(--theme-white-text-color);
+                @include font20;
+                max-width: 415px;
+
+                @media(max-width:576px) {
+                    @include font16;
+                }
+            }
+        }
+
+    }
+
+    .language-grid {
+        @include grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 60px;
+        padding: 0 30px;
+
+        @media(max-width:1024px) {
+            gap: 20px;
+            padding: 0;
+        }
+
+        @media(max-width:768px) {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow: auto;
+            overflow-y: hidden;
+        }
+
+        @media(max-width:576px) {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow: auto;
+            overflow-y: hidden;
+        }
+
+        .language-item {
+            position: relative;
+            top: 0;
+
+            .language-image {
+
+                img {
+                    height: 500px;
+                    object-fit: cover;
+                    width: 100%;
+
+                    @media(max-width:768px) {
+                        height: 400px;
+                        min-width: 300px;
+                    }
+
+                    @media(max-width:576px) {
+                        height: 350px;
+                        border-radius: 10px;
+                        min-width: 300px;
+                    }
+
+                }
+            }
+
+            .language-text {
+                @include flex;
+                align-items: center;
+                justify-content: space-between;
+                bottom: 24px;
+                left: 0;
+                position: absolute;
+                width: 100%;
+
+                h3 {
+                    color: var(--theme-white-text-color);
+                    @include font30-medium;
+                    margin-left: 24px;
+                }
+
+                img {
+                    margin-right: 24px;
+                }
+            }
+        }
+    }
+}

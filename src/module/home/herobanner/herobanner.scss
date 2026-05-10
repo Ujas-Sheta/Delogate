@@ -1,0 +1,67 @@
+@import "../../../scss/main.scss";
+
+.herobanner-section {
+    background-color: var(--theme-herobanner-background-color);
+    padding: 90px 0 56px;
+
+    @media(max-width:576px) {
+        padding: 40px 0 30px;
+    }
+
+    .herobanner-grid {
+        @include grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+
+        @media(max-width:768px) {
+            grid-template-columns: 1fr;
+        }
+
+        .herobanner-text {
+            h1 {
+                color: var(--theme-black-text-color);
+                @include font72;
+                margin: 30px 0 35px;
+                max-width: 723px;
+
+                @media(max-width:576px) {
+                    @include font30-medium;
+                    margin: 0 0 35px;
+                }
+
+                span {
+                    color: var(--theme-header-text-border-color);
+                }
+            }
+
+            p {
+                color: var(--theme-herobanner-text-color);
+                @include font24;
+                margin: 0 0 49px;
+                max-width: 552px;
+
+                @media(max-width:576px) {
+                    @include font20;
+                }
+            }
+
+            button {
+                @include herobanner-btn;
+            }
+        }
+
+        .herobanner-image{
+
+            img{
+
+                height: 500px;
+                width: 100%;
+                object-fit: cover;
+
+                @media(max-width:576px) {
+                    height: 400px;;
+                }
+            }
+        }
+    }
+}

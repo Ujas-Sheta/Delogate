@@ -1,0 +1,63 @@
+@import "../../../scss/main.scss";
+
+.trust-section {
+    padding: 100px 0;
+
+    @media(max-width:576px) {
+        padding: 50px 0;
+     }
+
+    .trust-heading {
+        padding: 0 0 65px;
+
+        @media(max-width:576px) {
+           padding-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--theme-black-text-color);
+            @include font38;
+            text-align: center;
+
+            @media(max-width:576px) {
+                @include font30-medium;
+            }
+
+            span {
+                color: var(--theme-header-text-color);
+            }
+        }
+    }
+
+    .trust-flex {
+        @include flex;
+        justify-content: space-between;
+
+        @media(max-width:768px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        @media(max-width:1080px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        @media(max-width:576px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px 20px;
+        }
+
+        img {
+            @media(max-width:576px) {
+                height: 16px;
+            }
+
+        }
+
+
+    }
+}

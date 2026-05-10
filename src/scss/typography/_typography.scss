@@ -1,0 +1,161 @@
+@mixin font16-medium {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font14-bold {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+@mixin font72 {
+    font-size: 72px;
+    font-weight: 500;
+    line-height: 80px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font24 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font24-medium {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 30px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font38 {
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 60px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font48-bold {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 60px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font22 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: normal;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font14 {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font48-medium {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 60px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font30-bold {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 38px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font18 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font20 {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font30-medium {
+    font-size: 25px;
+    font-weight: 500;
+    line-height: normal;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font18-bolder {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: normal;
+    font-family: 'Mulish', sans-serif;
+}
+
+@mixin font66-bolder {
+    font-size: 66px;
+    font-weight: 700;
+    line-height: normal;
+    font-family: 'Mulish', sans-serif;
+}
+
+@mixin font23-bold {
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 37px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font16{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: 'Inter', sans-serif;
+}
+
+@mixin font16-font{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: 'Outfit', sans-serif;
+}
+
+@mixin font18-bold {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+@mixin font20-medium {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+@mixin font12 {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+@mixin font28-medium {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: normal;
+}
+
+@mixin font48-bolder {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+}

@@ -1,0 +1,120 @@
+@import "../../../scss/main.scss";
+
+.header-section {
+    padding: 14px 0;
+    background-color: var(--theme-white-background-color);
+    box-shadow: 0 4px 20px #00000024;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+
+    .header-flex {
+        @include flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .header-logo {
+            img {
+                height: 52px;
+                max-width: 100%;
+
+                @media(max-width:768px) {
+                    display: none;
+                }
+            }
+
+            .header-icon-tablet {
+                display: none;
+                @media(max-width:768px) {
+                        display: block;
+                    }
+
+                img {
+                    height: 20px;
+                    @media(max-width:768px) {
+                        display: block;
+                    }
+                }
+            }
+        }
+
+        .header-menu {
+            @include flex;
+            align-items: center;
+
+            @media(max-width:768px) {
+                display: none;
+            }
+
+            @media(max-width:1080px) {
+                display: none;
+            }
+
+            .text-icon {
+                align-items: center;
+                border-right: 1px solid var(--theme-header-text-border-color-2);
+                padding: 0 30px;
+                position: relative;
+                @include flex;
+                gap: 7px;
+
+                .border {
+                    background-color: var(--theme-header-text-border-color);
+                    width: 100%;
+                    height: 2px;
+                    bottom: -30px;
+                    left: 0;
+                    position: absolute;
+                }
+            }
+
+            .text-icon-border-none {
+                align-items: center;
+                border: none;
+                padding: 0 30px;
+            }
+
+            a {
+                @include font16-medium;
+            }
+
+            .header-text-color {
+                color: var(--theme-header-text-color);
+            }
+
+            img {
+                height: 16px;
+                max-width: 100%;
+            }
+        }
+
+        .header-logo-tablet {
+            display: none;
+
+            @media(max-width:768px) {
+                display: block;
+                padding-left: 50px;
+            }
+
+            img {
+                height: 52px;
+                max-width: 100%;
+
+                @media(max-width:576px) {
+                    height: 40px;
+                }
+            }
+        }
+
+        .header-btn {
+            @media(max-width:576px) {
+                display: none;
+            }
+            button {
+                @include header-btn;
+            }
+        }
+    }
+
+
+}

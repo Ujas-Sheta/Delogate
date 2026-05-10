@@ -1,0 +1,188 @@
+@import "../../../scss/main.scss";
+
+
+.footer-section {
+    background-color: var(--theme-white-background-color);
+    box-shadow: 0 -4px 30px #0000002e;
+    padding: 90px 0 0;
+
+    @media(max-width:576px) {
+        padding: 50px 0 0;
+    }
+
+    .footer-grid {
+        @include grid;
+        grid-template-columns: 390px 1fr;
+        gap: 150px;
+        border-bottom: 1px solid var(--theme-footer-border-color);
+        margin: 0 auto;
+        max-width: 1286px;
+        padding: 0 0 48px;
+
+        @media(max-width:1024px) {
+            grid-template-columns: 1fr;
+            gap: 70px;
+        }
+
+        @media(max-width:768px) {
+            grid-template-columns: 1fr;
+            gap: 70px;
+        }
+
+        @media(max-width:576px) {
+            gap: 30px;
+            padding: 0 0 30px;
+        }
+
+        .footer-item-1 {
+            @media(max-width:576px) {
+                text-align: center;
+            }
+
+            img {
+                margin-bottom: 27px;
+            }
+
+            p {
+                padding-bottom: 34px;
+                color: var(--theme-black-text-color);
+                @include font14;
+            }
+
+            .social-flex {
+                @include flex;
+                align-items: center;
+                gap: 24px;
+
+                @media(max-width:576px) {
+                    justify-content: center;
+                }
+
+                img {
+                    max-width: 100%;
+                }
+            }
+        }
+
+        .footer-item-2 {
+            .footer-menu-flex {
+                @include flex;
+                justify-content: space-between;
+
+                @media(max-width:576px) {
+                    display: block;
+                    text-align: center;
+                }
+
+                .footer-menu {
+
+                    @media(max-width:576px) {
+                        padding-bottom: 20px;
+                    }
+
+                    h3 {
+                        color: var(--theme-black-text-color);
+                        @include font18-bold;
+                        margin: 0 0 10px;
+
+                    }
+
+                    .footer-line-flex {
+                        @media(max-width:576px) {
+                            @include flex;
+                            justify-content: center;
+                        }
+
+                        .footer-line {
+                            background-color: var(--theme-header-text-border-color);
+                            height: 2px;
+                            width: 40px;
+                            margin-top: -8px;
+                        }
+
+                    }
+
+                    .footer-menu-text {
+                        padding-top: 24px;
+
+                        @media(max-width:576px) {
+                            padding-top: 10px;
+                        }
+
+                        a {
+                            display: block;
+                            padding-bottom: 15px;
+                            color: var(--theme-footer-text-color);
+                            @include font16-font;
+
+                            @media(max-width:576px) {
+                                padding-bottom: 5px;
+                            }
+                        }
+                    }
+
+                    .footer-flex {
+                        @include flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 24px 0 40px;
+
+                        @media(max-width:576px) {
+                            justify-content: center;
+                            padding: 15px 0 20px;
+                        }
+
+                        img {
+                            max-width: 100%;
+                        }
+
+                        span {
+                            @include font16-font;
+                            color: var(--theme-black-text-color);
+                        }
+                    }
+
+                    .footer-btn {
+                        @include flex;
+                        align-items: center;
+                        gap: 7px;
+                        background-color: var(--theme-herobanner-button-background-color);
+                        border: none;
+                        border-radius: 8px;
+                        padding: 7px 16px;
+
+                        @media(max-width:576px) {
+                            justify-content: center;
+                            margin: 0 30px;
+                            
+                        }
+
+                        h4 {
+                            @include font20-medium;
+                            color: var(--theme-white-text-color);
+                            border: none;
+
+                            @media(max-width:576px) {
+                                @include font16-medium;
+                            }
+                        }
+
+                        img {
+                            max-width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .copy-right {
+        padding: 30px 0 21px;
+
+        p {
+            color: var(--theme-black-text-color);
+            @include font14;
+            text-align: center;
+        }
+    }
+}
